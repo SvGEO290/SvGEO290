@@ -1,57 +1,42 @@
-# 👋 Hi, I’m Samuel George  
-
-> *“The future of tech isn’t just built on technical knowledge, but on the perspectives we bring from outside of it.”*  
-
-I strive to **build products that matter**. Every dream or goal can become a product — whether it’s the product of someone’s vision, something designed for people, or simply the result of hard work.  
-
-With my **Computer Science background** and growing skills in **AI, product development, and collaboration**, I aim to create meaningful solutions that make an impact.  
-I’m proud to have fought to become a **jack of all trades**, blending technical knowledge, leadership, and business experience.  
-*The sum of the parts is greater than the whole* — and I believe my diverse skill set allows me to add real value in any team or project.  
+<h1 align="center">Samuel George</h1>
+<h3 align="center">Building meaningful products through Computer Science, AI, and real-world experience</h3>
 
 ---
 
-## 🛠️ Tech Stack & Skills  
-
-### 💻 Languages  
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)  
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)  
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)  
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)  
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)  
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)  
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)  
-
-### ⚙️ Frameworks & Tools  
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)  
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)  
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)  
-![OpenVINO](https://img.shields.io/badge/OpenVINO-0071C5?style=for-the-badge&logo=intel&logoColor=white)  
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)  
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)  
+<!-- Typing animation (clean, no emojis) -->
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3500&pause=1000&color=2E86C1&center=true&vCenter=true&width=700&lines=Computer+Science+%7C+AI+%7C+Product+Development;Project+Management+%7C+Startups+%7C+Innovation;The+Sum+of+the+Parts+is+Greater+Than+the+Whole" alt="Typing SVG" />
+  </a>
+</p>
 
 ---
 
-## 🌱 Current Focus  
-- Building **AI-driven demos and applications**  
-- Exploring **product-focused projects with startups**  
-- Expanding **full-stack and machine learning expertise**  
+<!-- Hero GIF or static hero image -->
+<p align="center">
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="500" alt="Coding animation">
+</p>
 
 ---
 
-## 📌 Featured Projects  
+## About Me  
 
-🔹 [**Thalasson Water Website**](https://github.com/SvGEO290/ThallassonWater) – Sleek, modern brand website built with HTML, CSS, and JavaScript.  
-🔹 [**Betting Bros**](https://github.com/your-link) – Sports betting statistical guidance app using NBA data & ML predictions.  
-🔹 [**Recipe Website Project**](https://github.com/your-link) – Full-stack recipe site with meal planning and user interaction features.  
+The future of tech isn’t just built on technical knowledge, but on the perspectives we bring from outside of it.  
+I strive to build products that matter. Every dream or goal can become a product, whether it’s built for people, born from vision, or the outcome of hard work.  
 
----
-
-## 🤝 Let’s Connect  
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-link)  
-[![Portfolio](https://img.shields.io/badge/Portfolio-12100E?style=for-the-badge&logo=vercel&logoColor=white)](https://your-portfolio-link.com)  
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:youremail@example.com)  
+With my Computer Science background and hands-on experience in AI, product development, and startups, I’ve worked to become a **jack of all trades**—blending technical ability with leadership and business insight. I believe the sum of the parts is greater than the whole, and that diverse experience creates real value in any team or project.  
 
 ---
 
-✨ *“Let’s connect and talk about what we can build together!”*  
+## Focus Areas  
+
+- Building meaningful technology products  
+- AI research, demos, and applications  
+- Product development in startup environments  
+- Combining technical expertise with leadership and business  
+
+---
+
+<p align="center">
+  <strong>Let’s connect and talk about what we can build together.</strong>
+</p>
